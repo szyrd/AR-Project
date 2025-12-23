@@ -1,0 +1,65 @@
+# Unity build artifacts and caches
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# Package caches and generated data
+[Aa]ssetBundles/
+[Mm]emoryCaptures/
+[Rr]ecords/
+[Pp]rofileData/
+[Ss]ysInfo/
+
+# Textures/lighting/mesh caches
+[Ll]ightmapSnapshot/
+[Ll]ightmap-*/**
+[Ll]ightProbeSnapshot/
+[Ss]treamingAssets/aa/
+
+# Unity auto-generated files
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.db
+*.tmp
+
+# Build outputs
+*.apk
+*.aab
+*.unitypackage
+
+# IDE/project files
+.DS_Store
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.sln.DotSettings
+*.csproj.user
+*.rsuser
+*.orig
+
+# Rider/VS cache
+/.gradle/
+.vs/
+
+# Crash and profiler data
+sysinfo.txt
+crashlytics-build.properties
+
+# Exclude local test coverage reports
+CoverageResults/
+
+
